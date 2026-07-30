@@ -1,0 +1,31 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# database (do not commit real store data)
+/data/*.db
+/data/*.db-journal
+/data/*.db-wal
+/data/*.db-shm
+
+# uploaded files (do not commit user uploads)
+/public/uploads/products/*
+!/public/uploads/products/.gitkeep
+/public/uploads/receipts/*
+!/public/uploads/receipts/.gitkeep
+
+# env files
+.env
+.env.local
+.env.production
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
