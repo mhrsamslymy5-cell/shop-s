@@ -8,10 +8,17 @@
 # production
 /build
 
-# database temporary files
+# database (do not commit real store data)
+/data/*.db
 /data/*.db-journal
 /data/*.db-wal
 /data/*.db-shm
+
+# uploaded files (do not commit user uploads)
+/public/uploads/products/*
+!/public/uploads/products/.gitkeep
+/public/uploads/receipts/*
+!/public/uploads/receipts/.gitkeep
 
 # env files
 .env
@@ -22,9 +29,3 @@
 .DS_Store
 *.pem
 npm-debug.log*
-
-# uploads
-/public/uploads/products/*
-!/public/uploads/products/.gitkeep
-/public/uploads/receipts/*
-!/public/uploads/receipts/.gitkeep
